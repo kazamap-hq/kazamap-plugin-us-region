@@ -1,0 +1,89 @@
+# Check and contract tests for the U.S. region pack.
+# Checks out kazamap (the core), places this repository at its plugins/us, and runs the official-pack check and the contract tests.
+# The check results (SQL, fetch hosts and boundary lines that need human review) appear in the job Summary. Even when this passes, a human must review added SQL expressions and hosts.
+# The kazamap repository and ref are provisional until the organization is created (fix KAZAMAP_REPOSITORY and KAZAMAP_REF then).
+name: check
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+concurrency:
+  group: check-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  KAZAMAP_REPOSITORY: kazamap-hq/kazamap
+  KAZAMAP_REF: main
+
+jobs:
+  check:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    services:
+      # Compares the PG code key expressions (keySql) with the JS versions. It only SELECTs the expressions (PostGIS is not needed).
+      db:
+        image: postgres:17-alpine
+        env:
+          POSTGRES_USER: kazamap
+          POSTGRES_PASSWORD: kazamap
+          POSTGRES_DB: postgres
+        ports: ["5432:5432"]
+        options: >-
+          --health-cmd "pg_isready -U kazamap"
+          --health-interval 5s
+          --health-timeout 5s
+          --health-retries 20
+    env:
+      KAZAMAP_CONTRACT_PG_URL: postgres://kazamap:kazamap@localhost:5432/postgres
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          repository: ${{ env.KAZAMAP_REPOSITORY }}
+          ref: ${{ env.KAZAMAP_REF }}
+          path: kazamap
+
+      - uses: actions/checkout@v4
+        with:
+          path: kazamap/plugins/us
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: |
+            kazamap/package-lock.json
+            kazamap/shared/package-lock.json
+            kazamap/api/package-lock.json
+
+      - name: npm ci
+        working-directory: kazamap
+        run: |
+          npm ci
+          (cd shared && npm ci)
+          (cd api && npm ci)
+
+      # Comments must be in English (kazamap/no-cjk-comments, same rule as the core's lint:comments)
+      - name: Comments in English
+        working-directory: kazamap/plugins/us
+        run: ../../node_modules/.bin/eslint .
+
+      - name: plugins.gen.ts・DuckDB の拡張・型
+        working-directory: kazamap/api
+        run: |
+          KAZAMAP_PLUGINS=us node ../plugin-api/gen.mjs
+          node bin/install_duckdb_extensions.mjs duckdb_extensions
+          npm run plugin:typecheck
+          npx tsc --noEmit -p .
+
+      - name: 判定と契約テスト
+        working-directory: kazamap/api
+        run: |
+          npx tsx ../plugin-api/check.ts ../plugins/us --official
+          npx tsx ../plugin-api/harness/run.ts ../plugins/us --require-pg
+
+      - name: 契約テストの差分
+        if: failure()
+        run: diff kazamap/plugins/us/test/contract.golden.json kazamap/plugins/us/test/contract.golden.actual.json || true

@@ -1,0 +1,11 @@
+{
+    "id": "us",
+    "apiVersion": 1,
+    "version": "0.3.0",
+    "kind": "region",
+    "name": { "en_US": "United States", "ja_JP": "アメリカ合衆国" },
+    "bbox": [[144, -15, 180, 72], [-180, -15, -64, 72]],
+    "license": "Apache-2.0",
+    "maintainers": [{ "name": "Tasuku Kazama", "github": "tasukaz" }],
+    "recommended": { "locale": "en_US", "view": [-125, 24, -66.9, 49.5] }
+}

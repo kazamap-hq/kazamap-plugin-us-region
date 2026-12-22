@@ -1,0 +1,187 @@
+{
+    "normalizers": {
+        "us.acs_value": {
+            "values": ["334922499", "-555555555", "-666666666", "-999999999", "-888888888", "-222222222", "-333333333", " -666666666 ", "-1", "38.9", "250001", ""]
+        },
+        "us.street_name": {
+            "values": ["Pennsylvania Ave NW", "PENNSYLVANIA AVENUE NW", "74th Ave", "North Topanga Canyon Boulevard", "Rockaway Beach Blvd", "BEACH 116 ST", "Ave A-10", "S. Atlantic Ave.", "Avenue N", "N St", "  Main   Street  South ", "State Rte 1", "Peña St", "W 3rd St N", "E Street SE", "N St NW", "West Avenue S", "S Park Ave", "Fifth Avenue", "E First St", "Twentieth St", "First View St", "Street", "North", "", " "]
+        },
+        "us.street_core": {
+            "values": ["Pennsylvania Ave NW", "PENNSYLVANIA AVENUE NW", "74th Ave", "North Topanga Canyon Boulevard", "Rockaway Beach Blvd", "BEACH 116 ST", "Ave A-10", "S. Atlantic Ave.", "Avenue N", "N St", "  Main   Street  South ", "State Rte 1", "Peña St", "W 3rd St N", "E Street SE", "N St NW", "West Avenue S", "S Park Ave", "Fifth Avenue", "E First St", "Twentieth St", "First View St", "Street", "North", "", " "]
+        }
+    },
+    "codeKeys": {
+        "us.state": {
+            "values": ["06", "6", "6.0", "ca", "CA", " TX ", "0400000US06", "03", "99", "XX", "060", "", null],
+            "columns": [
+                { "name": "STATEFP", "values": ["06", "48", "36"] },
+                { "name": "state", "values": ["CA", "TX", "NY"] },
+                { "name": "state", "values": ["California", "Texas", "New York"] },
+                { "name": "GEO_ID", "values": ["0400000US06", "0400000US48", "0400000US36"] }
+            ]
+        },
+        "us.county": {
+            "values": ["06037", "6037", "6037.0", "0500000US06037", "8600000US06001", "0600000US0603791400", "09110", "03001", "99001", "060370", "abc", "", null],
+            "columns": [
+                { "name": "GEOID", "values": ["06037", "48201", "36061"] },
+                { "name": "county_fips", "values": ["6037", "48201", "36061"] },
+                { "name": "GEO_ID", "values": ["0500000US06037", "0500000US48201", "0500000US36061"] },
+                { "name": "COUNTYFP", "values": ["037", "201", "061"] },
+                { "name": "population", "values": ["10014009", "4731145", "1694251"] }
+            ]
+        },
+        "us.tract": {
+            "values": ["06037101110", "6037101110", "1400000US06037101110", "06037101", ""],
+            "columns": [
+                { "name": "GEOID", "values": ["06037101110", "06037101122", "06037101220"] },
+                { "name": "tract", "values": ["06037101110", "06037101122", "06037101220"] }
+            ]
+        },
+        "us.bg": {
+            "values": ["060371011101", "60371011101", "1500000US060371011101", "06037101110", ""],
+            "columns": [
+                { "name": "GEOID", "values": ["060371011101", "060371011102", "060371011221"] },
+                { "name": "GEOIDFQ", "values": ["1500000US060371011101", "1500000US060371011102", "1500000US060371011221"] }
+            ]
+        },
+        "us.place": {
+            "values": ["0644000", "644000", "1600000US0644000", "44000", ""],
+            "columns": [
+                { "name": "GEOID", "values": ["0644000", "4835000", "3651000"] },
+                { "name": "place_fips", "values": ["0644000", "4835000", "3651000"] }
+            ]
+        },
+        "us.cousub": {
+            "values": ["0603791400", "603791400", "0600000US0603791400", "0500000US06037", "06037914", ""],
+            "columns": [
+                { "name": "GEOID", "values": ["0603791400", "0900104720", "2500107000"] },
+                { "name": "cousub_fips", "values": ["0603791400", "0900104720", "2500107000"] },
+                { "name": "GEO_ID", "values": ["0600000US0603791400", "0600000US0900104720", "0600000US2500107000"] }
+            ]
+        },
+        "us.zcta": {
+            "values": ["90012", "02134", "2134", "501", "90012-3456", "860Z200US90012", "8600000US90012", "0500000US06037", "90012.0", "9001", "12", "123456", "abcde", "", null],
+            "columns": [
+                { "name": "ZIP", "values": ["90012", "02134", "10001"] },
+                { "name": "ZCTA5CE20", "values": ["90012", "02134", "10001"] },
+                { "name": "zip_code", "values": ["90012-3456", "02134-1234", "10001-0001"] },
+                { "name": "postal", "values": ["90012-3456", "2134", "10001"] },
+                { "name": "zip", "values": ["100-0001", "060-0001", "900-0001"] },
+                { "name": "GEOID", "values": ["06037", "48201", "36061"] }
+            ]
+        }
+    },
+    "scenarios": {
+        "us.tiger.addrfeat": {
+            "scopes": [{}, { "county": ["06037", "36081", "11001"] }, { "county": ["6037"] }, { "county": ["06037/../x"] }],
+            "files": [
+                { "format": "shapefile", "columns": ["TLID", "TFIDL", "TFIDR", "ARIDL", "ARIDR", "LINEARID", "FULLNAME", "LFROMHN", "LTOHN", "RFROMHN", "RTOHN", "ZIPL", "ZIPR", "EDGE_MTFCC", "ROAD_MTFCC", "PARITYL", "PARITYR", "PLUS4L", "PLUS4R", "LFROMTYP", "LTOTYP", "RFROMTYP", "RTOTYP", "OFFSETL", "OFFSETR", { "name": "geom", "geometry": true }], "values": { "FULLNAME": "Queens Blvd" } },
+                { "format": "shapefile", "columns": ["TLID", "FULLNAME", "LINEARID", { "name": "geom", "geometry": true }], "values": {} }
+            ]
+        },
+        "us.tiger.state": {
+            "scopes": [{}],
+            "files": [
+                { "format": "shapefile", "columns": ["REGION", "DIVISION", "STATEFP", "STATENS", "GEOID", "GEOIDFQ", "STUSPS", "NAME", { "name": "geom", "geometry": true }], "values": { "GEOID": "06" } },
+                { "format": "shapefile", "columns": ["STATEFP", "STATENS", "GEOIDFQ", "GEOID", "STUSPS", "NAME", { "name": "geom", "geometry": true }], "values": { "GEOID": "6" } }
+            ]
+        },
+        "us.tiger.county": {
+            "scopes": [{}],
+            "files": [
+                { "format": "shapefile", "columns": ["STATEFP", "COUNTYFP", "COUNTYNS", "GEOID", "GEOIDFQ", "NAME", { "name": "geom", "geometry": true }], "values": { "GEOID": "06037" } },
+                { "format": "csv", "columns": ["STATEFP", "COUNTYFP", "COUNTYNS", "GEOID"], "values": { "GEOID": "06037" } }
+            ]
+        },
+        "us.tiger.tract": {
+            "scopes": [{}, { "state": ["06", "44"] }, { "state": ["03"] }, { "state": ["CA"] }],
+            "files": [
+                { "format": "shapefile", "columns": ["STATEFP", "COUNTYFP", "TRACTCE", "GEOID", { "name": "geom", "geometry": true }], "values": { "GEOID": "06037101110" } },
+                { "format": "shapefile", "columns": ["STATEFP", "COUNTYFP", "TRACTCE", "BLKGRPCE", "GEOID", { "name": "geom", "geometry": true }], "values": { "GEOID": "060371011101" } }
+            ]
+        },
+        "us.tiger.bg": {
+            "scopes": [{ "state": ["11"] }],
+            "files": [
+                { "format": "shapefile", "columns": ["STATEFP", "COUNTYFP", "TRACTCE", "BLKGRPCE", "GEOID", { "name": "geom", "geometry": true }], "values": { "GEOID": "060371011101" } }
+            ]
+        },
+        "us.tiger.place": {
+            "scopes": [{ "state": ["60", "78"] }],
+            "files": [
+                { "format": "shapefile", "columns": ["STATEFP", "PLACEFP", "PLACENS", "GEOID", { "name": "geom", "geometry": true }], "values": { "GEOID": "0644000" } }
+            ]
+        },
+        "us.tiger.zcta520": {
+            "scopes": [{}],
+            "files": [
+                { "format": "shapefile", "columns": ["ZCTA5CE20", "GEOID20", "GEOIDFQ20", { "name": "geom", "geometry": true }] },
+                { "format": "shapefile", "columns": ["ZCTA5CE20", "GEOID20"] }
+            ]
+        },
+        "us.tiger.cousub": {
+            "scopes": [{}, { "state": ["09", "25"] }],
+            "files": [
+                { "format": "shapefile", "columns": ["STATEFP", "COUNTYFP", "COUSUBFP", "COUSUBNS", "GEOID", { "name": "geom", "geometry": true }], "values": { "GEOID": "0900104720" } },
+                { "format": "shapefile", "columns": ["STATEFP", "COUNTYFP", "COUSUBFP", "COUSUBNS", "GEOID", { "name": "geom", "geometry": true }], "values": { "GEOID": "06037" } }
+            ]
+        },
+        "us.tiger.primaryroads": { "scopes": [{}] },
+        "us.tiger.prisecroads": { "scopes": [{}, { "state": ["06"] }] },
+        "us.tiger.rails": { "scopes": [{}] },
+        "us.tiger.cbsa": { "scopes": [{}] },
+        "us.acs5.b01003": { "scopes": [{}] },
+        "us.acs5.b01002": { "scopes": [{}] },
+        "us.acs5.b19013": { "scopes": [{}] },
+        "us.acs5.b25077": { "scopes": [{}] },
+        "us.acs5.b25064": { "scopes": [{}] },
+        "us.usgs.gnis": { "scopes": [{}, { "state": ["AL", "VI"] }, { "state": ["01"] }, { "state": ["XX"] }] },
+        "us.cb.state": { "scopes": [{}] },
+        "us.cb.county": { "scopes": [{}] },
+        "us.cb.cousub": { "scopes": [{}] }
+    },
+    "words": {
+        "rows": [
+            ["06037", "Los Angeles County", "10014009"],
+            ["Total", null, "331449281"],
+            ["Note: estimates", null, null],
+            ["Source: U.S. Census Bureau", null, null]
+        ]
+    },
+    "geocoders": {
+        "us.tiger": {
+            "addresses": [
+                "123 N Main St Apt 4, Springfield, IL 62701",
+                "33-01 Queens Blvd, Long Island City, NY 11101",
+                "33-1 Queens Boulevard, Long Island City, NY 11101-1234",
+                "1600 Pennsylvania Avenue Northwest Washington DC 20500",
+                "123 1/2 S Atlantic Ave, Monterey Park, California",
+                "123A Beach 116th Street, Queens, NY 11694, USA",
+                "350 5th Ave #3400, New York, NY 10118",
+                "500 W Temple St, Suite 200, Los Angeles, CA 90012",
+                "Main Street, Springfield, IL 62701",
+                "PO Box 12, Springfield, IL",
+                "Mount Vernon, WA",
+                "123 Main St Springfield IL",
+                "350 Fifth Avenue New York NY",
+                "168-48 Powells Cove Blvd, NY 11357",
+                "5507 D Marchbanks Lane SW, Washington, DC 20032",
+                "210 B Street SW, Washington, DC 20319",
+                "16538 Via Floresta, Pacific Palisades, CA 90272",
+                "2210 Mt Vernon Ave APT4, Alexandria, VA 22301",
+                "612 E Washington Blvd Number 11, Pasadena, CA 91104",
+                "950 S Flower St 110, Los Angeles, CA 90015",
+                "533 East Avenue J10, Lancaster, CA 93535",
+                "12 County Road 5, TX 75001",
+                "Texas",
+                "Log in",
+                "鳥取市面影1-2-3"
+            ],
+            "columns": [
+                { "name": "address", "values": ["123 N Main St, Springfield, IL 62701", "350 5th Ave, New York, NY 10118", null] },
+                { "name": "notes", "values": ["123 N Main St, Springfield, IL 62701", "call back", "n/a"] },
+                { "name": "address", "values": ["鳥取市面影1-2-3", "米子市青木123"] }
+            ]
+        }
+    }
+}

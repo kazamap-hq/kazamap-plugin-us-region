@@ -1,0 +1,27 @@
+kazamap region pack: us
+Copyright 2026 The kazamap Authors
+
+This pack is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+The data file data/masters/us_area.jsonl (the region master us.area: states,
+counties and county subdivisions) is derived from the following sources, which
+are works of the United States Government and in the public domain in the
+United States (17 U.S.C. §105). The U.S. Government may assert copyright
+outside the United States.
+
+- U.S. Census Bureau, TIGER/Line Shapefiles, 2026 edition (STATE, COUNTY and
+  COUSUB): names, codes, bounding boxes, representative points and simplified
+  boundaries
+- U.S. Census Bureau, TIGER/Line Shapefiles, 2013, 2019 and 2021 editions
+  (COUNTY): boundaries of former counties and county equivalents
+- U.S. Census Bureau, "Substantial Changes to Counties and County Equivalent
+  Entities: 1970-Present": the periods of validity of counties changed since 2010
+
+Source: U.S. Census Bureau, TIGER/Line Shapefiles.
+"TIGER/Line" is a registered trademark of the U.S. Census Bureau.
+The boundaries were simplified (county subdivisions with ST_CoverageSimplify
+0.002 degrees, about 200 m; current counties and states are unions of the
+simplified subdivisions; former counties were simplified directly with 0.002
+degrees); islands smaller than 1 ha were dropped. They are not the original
+data and are for statistical purposes only; they do not convey legal
+jurisdiction. The build script is tools/masters/build.mts.

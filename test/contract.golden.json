@@ -1,0 +1,2635 @@
+{
+  "pack": "us",
+  "normalizers": {
+    "us.acs_value": {
+      "values": [
+        {
+          "value": "334922499",
+          "result": "334922499",
+          "looksLike": false
+        },
+        {
+          "value": "-555555555",
+          "result": null,
+          "looksLike": false
+        },
+        {
+          "value": "-666666666",
+          "result": null,
+          "looksLike": false
+        },
+        {
+          "value": "-999999999",
+          "result": null,
+          "looksLike": false
+        },
+        {
+          "value": "-888888888",
+          "result": null,
+          "looksLike": false
+        },
+        {
+          "value": "-222222222",
+          "result": null,
+          "looksLike": false
+        },
+        {
+          "value": "-333333333",
+          "result": null,
+          "looksLike": false
+        },
+        {
+          "value": " -666666666 ",
+          "result": null,
+          "looksLike": false
+        },
+        {
+          "value": "-1",
+          "result": "-1",
+          "looksLike": false
+        },
+        {
+          "value": "38.9",
+          "result": "38.9",
+          "looksLike": false
+        },
+        {
+          "value": "250001",
+          "result": "250001",
+          "looksLike": false
+        },
+        {
+          "value": "",
+          "result": null,
+          "looksLike": false
+        }
+      ]
+    },
+    "us.street_name": {
+      "values": [
+        {
+          "value": "Pennsylvania Ave NW",
+          "result": "PENNSYLVANIA AVE NW",
+          "looksLike": false
+        },
+        {
+          "value": "PENNSYLVANIA AVENUE NW",
+          "result": "PENNSYLVANIA AVE NW",
+          "looksLike": false
+        },
+        {
+          "value": "74th Ave",
+          "result": "74 AVE",
+          "looksLike": false
+        },
+        {
+          "value": "North Topanga Canyon Boulevard",
+          "result": "N TOPANGA CYN BLVD",
+          "looksLike": false
+        },
+        {
+          "value": "Rockaway Beach Blvd",
+          "result": "ROCKAWAY BCH BLVD",
+          "looksLike": false
+        },
+        {
+          "value": "BEACH 116 ST",
+          "result": "BCH 116 ST",
+          "looksLike": false
+        },
+        {
+          "value": "Ave A-10",
+          "result": "AVE A10",
+          "looksLike": false
+        },
+        {
+          "value": "S. Atlantic Ave.",
+          "result": "S ATLANTIC AVE",
+          "looksLike": false
+        },
+        {
+          "value": "Avenue N",
+          "result": "AVE N",
+          "looksLike": false
+        },
+        {
+          "value": "N St",
+          "result": "N ST",
+          "looksLike": false
+        },
+        {
+          "value": "  Main   Street  South ",
+          "result": "MAIN ST S",
+          "looksLike": false
+        },
+        {
+          "value": "State Rte 1",
+          "result": "STATE RTE 1",
+          "looksLike": false
+        },
+        {
+          "value": "Peña St",
+          "result": "PEÑA ST",
+          "looksLike": false
+        },
+        {
+          "value": "W 3rd St N",
+          "result": "W 3 ST N",
+          "looksLike": false
+        },
+        {
+          "value": "E Street SE",
+          "result": "E ST SE",
+          "looksLike": false
+        },
+        {
+          "value": "N St NW",
+          "result": "N ST NW",
+          "looksLike": false
+        },
+        {
+          "value": "West Avenue S",
+          "result": "W AVE S",
+          "looksLike": false
+        },
+        {
+          "value": "S Park Ave",
+          "result": "S PARK AVE",
+          "looksLike": false
+        },
+        {
+          "value": "Fifth Avenue",
+          "result": "5 AVE",
+          "looksLike": false
+        },
+        {
+          "value": "E First St",
+          "result": "E 1 ST",
+          "looksLike": false
+        },
+        {
+          "value": "Twentieth St",
+          "result": "20 ST",
+          "looksLike": false
+        },
+        {
+          "value": "First View St",
+          "result": "1 VW ST",
+          "looksLike": false
+        },
+        {
+          "value": "Street",
+          "result": "ST",
+          "looksLike": false
+        },
+        {
+          "value": "North",
+          "result": "N",
+          "looksLike": false
+        },
+        {
+          "value": "",
+          "result": null,
+          "looksLike": false
+        },
+        {
+          "value": " ",
+          "result": null,
+          "looksLike": false
+        }
+      ]
+    },
+    "us.street_core": {
+      "values": [
+        {
+          "value": "Pennsylvania Ave NW",
+          "result": "PENNSYLVANIA AVE",
+          "looksLike": false
+        },
+        {
+          "value": "PENNSYLVANIA AVENUE NW",
+          "result": "PENNSYLVANIA AVE",
+          "looksLike": false
+        },
+        {
+          "value": "74th Ave",
+          "result": "74 AVE",
+          "looksLike": false
+        },
+        {
+          "value": "North Topanga Canyon Boulevard",
+          "result": "TOPANGA CYN BLVD",
+          "looksLike": false
+        },
+        {
+          "value": "Rockaway Beach Blvd",
+          "result": "ROCKAWAY BCH BLVD",
+          "looksLike": false
+        },
+        {
+          "value": "BEACH 116 ST",
+          "result": "BCH 116 ST",
+          "looksLike": false
+        },
+        {
+          "value": "Ave A-10",
+          "result": "AVE A10",
+          "looksLike": false
+        },
+        {
+          "value": "S. Atlantic Ave.",
+          "result": "ATLANTIC AVE",
+          "looksLike": false
+        },
+        {
+          "value": "Avenue N",
+          "result": "AVE N",
+          "looksLike": false
+        },
+        {
+          "value": "N St",
+          "result": "N ST",
+          "looksLike": false
+        },
+        {
+          "value": "  Main   Street  South ",
+          "result": "MAIN ST",
+          "looksLike": false
+        },
+        {
+          "value": "State Rte 1",
+          "result": "STATE RTE 1",
+          "looksLike": false
+        },
+        {
+          "value": "Peña St",
+          "result": "PEÑA ST",
+          "looksLike": false
+        },
+        {
+          "value": "W 3rd St N",
+          "result": "3 ST",
+          "looksLike": false
+        },
+        {
+          "value": "E Street SE",
+          "result": "E ST",
+          "looksLike": false
+        },
+        {
+          "value": "N St NW",
+          "result": "N ST",
+          "looksLike": false
+        },
+        {
+          "value": "West Avenue S",
+          "result": "AVE S",
+          "looksLike": false
+        },
+        {
+          "value": "S Park Ave",
+          "result": "PARK AVE",
+          "looksLike": false
+        },
+        {
+          "value": "Fifth Avenue",
+          "result": "5 AVE",
+          "looksLike": false
+        },
+        {
+          "value": "E First St",
+          "result": "1 ST",
+          "looksLike": false
+        },
+        {
+          "value": "Twentieth St",
+          "result": "20 ST",
+          "looksLike": false
+        },
+        {
+          "value": "First View St",
+          "result": "1 VW ST",
+          "looksLike": false
+        },
+        {
+          "value": "Street",
+          "result": "ST",
+          "looksLike": false
+        },
+        {
+          "value": "North",
+          "result": "N",
+          "looksLike": false
+        },
+        {
+          "value": "",
+          "result": null,
+          "looksLike": false
+        },
+        {
+          "value": " ",
+          "result": null,
+          "looksLike": false
+        }
+      ]
+    }
+  },
+  "codeKeys": {
+    "us.state": {
+      "values": [
+        {
+          "value": "06",
+          "key": "06"
+        },
+        {
+          "value": "6",
+          "key": "06"
+        },
+        {
+          "value": "6.0",
+          "key": "06"
+        },
+        {
+          "value": "ca",
+          "key": "06"
+        },
+        {
+          "value": "CA",
+          "key": "06"
+        },
+        {
+          "value": " TX ",
+          "key": "48"
+        },
+        {
+          "value": "0400000US06",
+          "key": "06"
+        },
+        {
+          "value": "03",
+          "key": null
+        },
+        {
+          "value": "99",
+          "key": null
+        },
+        {
+          "value": "XX",
+          "key": null
+        },
+        {
+          "value": "060",
+          "key": null
+        },
+        {
+          "value": "",
+          "key": null
+        },
+        {
+          "value": null,
+          "key": null
+        }
+      ],
+      "columns": [
+        {
+          "name": "STATEFP",
+          "looksLike": true
+        },
+        {
+          "name": "state",
+          "looksLike": true
+        },
+        {
+          "name": "state",
+          "looksLike": false
+        },
+        {
+          "name": "GEO_ID",
+          "looksLike": true
+        }
+      ]
+    },
+    "us.county": {
+      "values": [
+        {
+          "value": "06037",
+          "key": "06037"
+        },
+        {
+          "value": "6037",
+          "key": "06037"
+        },
+        {
+          "value": "6037.0",
+          "key": "06037"
+        },
+        {
+          "value": "0500000US06037",
+          "key": "06037"
+        },
+        {
+          "value": "8600000US06001",
+          "key": null
+        },
+        {
+          "value": "0600000US0603791400",
+          "key": null
+        },
+        {
+          "value": "09110",
+          "key": "09110"
+        },
+        {
+          "value": "03001",
+          "key": null
+        },
+        {
+          "value": "99001",
+          "key": null
+        },
+        {
+          "value": "060370",
+          "key": null
+        },
+        {
+          "value": "abc",
+          "key": null
+        },
+        {
+          "value": "",
+          "key": null
+        },
+        {
+          "value": null,
+          "key": null
+        }
+      ],
+      "columns": [
+        {
+          "name": "GEOID",
+          "looksLike": true
+        },
+        {
+          "name": "county_fips",
+          "looksLike": true
+        },
+        {
+          "name": "GEO_ID",
+          "looksLike": true
+        },
+        {
+          "name": "COUNTYFP",
+          "looksLike": false
+        },
+        {
+          "name": "population",
+          "looksLike": false
+        }
+      ]
+    },
+    "us.tract": {
+      "values": [
+        {
+          "value": "06037101110",
+          "key": "06037101110"
+        },
+        {
+          "value": "6037101110",
+          "key": "06037101110"
+        },
+        {
+          "value": "1400000US06037101110",
+          "key": "06037101110"
+        },
+        {
+          "value": "06037101",
+          "key": null
+        },
+        {
+          "value": "",
+          "key": null
+        }
+      ],
+      "columns": [
+        {
+          "name": "GEOID",
+          "looksLike": true
+        },
+        {
+          "name": "tract",
+          "looksLike": true
+        }
+      ]
+    },
+    "us.bg": {
+      "values": [
+        {
+          "value": "060371011101",
+          "key": "060371011101"
+        },
+        {
+          "value": "60371011101",
+          "key": "060371011101"
+        },
+        {
+          "value": "1500000US060371011101",
+          "key": "060371011101"
+        },
+        {
+          "value": "06037101110",
+          "key": null
+        },
+        {
+          "value": "",
+          "key": null
+        }
+      ],
+      "columns": [
+        {
+          "name": "GEOID",
+          "looksLike": true
+        },
+        {
+          "name": "GEOIDFQ",
+          "looksLike": true
+        }
+      ]
+    },
+    "us.place": {
+      "values": [
+        {
+          "value": "0644000",
+          "key": "0644000"
+        },
+        {
+          "value": "644000",
+          "key": "0644000"
+        },
+        {
+          "value": "1600000US0644000",
+          "key": "0644000"
+        },
+        {
+          "value": "44000",
+          "key": null
+        },
+        {
+          "value": "",
+          "key": null
+        }
+      ],
+      "columns": [
+        {
+          "name": "GEOID",
+          "looksLike": true
+        },
+        {
+          "name": "place_fips",
+          "looksLike": true
+        }
+      ]
+    },
+    "us.cousub": {
+      "values": [
+        {
+          "value": "0603791400",
+          "key": "0603791400"
+        },
+        {
+          "value": "603791400",
+          "key": "0603791400"
+        },
+        {
+          "value": "0600000US0603791400",
+          "key": "0603791400"
+        },
+        {
+          "value": "0500000US06037",
+          "key": null
+        },
+        {
+          "value": "06037914",
+          "key": null
+        },
+        {
+          "value": "",
+          "key": null
+        }
+      ],
+      "columns": [
+        {
+          "name": "GEOID",
+          "looksLike": true
+        },
+        {
+          "name": "cousub_fips",
+          "looksLike": true
+        },
+        {
+          "name": "GEO_ID",
+          "looksLike": true
+        }
+      ]
+    },
+    "us.zcta": {
+      "values": [
+        {
+          "value": "90012",
+          "key": "90012"
+        },
+        {
+          "value": "02134",
+          "key": "02134"
+        },
+        {
+          "value": "2134",
+          "key": "02134"
+        },
+        {
+          "value": "501",
+          "key": "00501"
+        },
+        {
+          "value": "90012-3456",
+          "key": "90012"
+        },
+        {
+          "value": "860Z200US90012",
+          "key": "90012"
+        },
+        {
+          "value": "8600000US90012",
+          "key": "90012"
+        },
+        {
+          "value": "0500000US06037",
+          "key": null
+        },
+        {
+          "value": "90012.0",
+          "key": "90012"
+        },
+        {
+          "value": "9001",
+          "key": "09001"
+        },
+        {
+          "value": "12",
+          "key": null
+        },
+        {
+          "value": "123456",
+          "key": null
+        },
+        {
+          "value": "abcde",
+          "key": null
+        },
+        {
+          "value": "",
+          "key": null
+        },
+        {
+          "value": null,
+          "key": null
+        }
+      ],
+      "columns": [
+        {
+          "name": "ZIP",
+          "looksLike": true
+        },
+        {
+          "name": "ZCTA5CE20",
+          "looksLike": true
+        },
+        {
+          "name": "zip_code",
+          "looksLike": true
+        },
+        {
+          "name": "postal",
+          "looksLike": true
+        },
+        {
+          "name": "zip",
+          "looksLike": false
+        },
+        {
+          "name": "GEOID",
+          "looksLike": false
+        }
+      ]
+    }
+  },
+  "srid": {
+    "srids": 0,
+    "candidates": 0,
+    "hints": [],
+    "points": []
+  },
+  "scenarios": {
+    "us.tiger.state": {
+      "scopes": [
+        {
+          "scopes": {},
+          "issues": [],
+          "downloads": [
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/STATE/tl_2026_us_state.zip",
+              "entry": "tl_2026_us_state.shp"
+            }
+          ]
+        }
+      ],
+      "files": [
+        {
+          "file": {
+            "format": "shapefile",
+            "columns": [
+              "REGION",
+              "DIVISION",
+              "STATEFP",
+              "STATENS",
+              "GEOID",
+              "GEOIDFQ",
+              "STUSPS",
+              "NAME",
+              {
+                "name": "geom",
+                "geometry": true
+              }
+            ],
+            "values": {
+              "GEOID": "06"
+            }
+          },
+          "detected": "us.tiger.state"
+        },
+        {
+          "file": {
+            "format": "shapefile",
+            "columns": [
+              "STATEFP",
+              "STATENS",
+              "GEOIDFQ",
+              "GEOID",
+              "STUSPS",
+              "NAME",
+              {
+                "name": "geom",
+                "geometry": true
+              }
+            ],
+            "values": {
+              "GEOID": "6"
+            }
+          },
+          "detected": null
+        }
+      ],
+      "columns": []
+    },
+    "us.tiger.county": {
+      "scopes": [
+        {
+          "scopes": {},
+          "issues": [],
+          "downloads": [
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/COUNTY/tl_2026_us_county.zip",
+              "entry": "tl_2026_us_county.shp"
+            }
+          ]
+        }
+      ],
+      "files": [
+        {
+          "file": {
+            "format": "shapefile",
+            "columns": [
+              "STATEFP",
+              "COUNTYFP",
+              "COUNTYNS",
+              "GEOID",
+              "GEOIDFQ",
+              "NAME",
+              {
+                "name": "geom",
+                "geometry": true
+              }
+            ],
+            "values": {
+              "GEOID": "06037"
+            }
+          },
+          "detected": "us.tiger.county"
+        },
+        {
+          "file": {
+            "format": "csv",
+            "columns": [
+              "STATEFP",
+              "COUNTYFP",
+              "COUNTYNS",
+              "GEOID"
+            ],
+            "values": {
+              "GEOID": "06037"
+            }
+          },
+          "detected": null
+        }
+      ],
+      "columns": []
+    },
+    "us.tiger.tract": {
+      "scopes": [
+        {
+          "scopes": {},
+          "issues": [],
+          "downloads": [
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/TRACT/tl_2026_01_tract.zip",
+              "entry": "tl_2026_01_tract.shp"
+            },
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/TRACT/tl_2026_02_tract.zip",
+              "entry": "tl_2026_02_tract.shp"
+            },
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/TRACT/tl_2026_04_tract.zip",
+              "entry": "tl_2026_04_tract.shp"
+            },
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/TRACT/tl_2026_05_tract.zip",
+              "entry": "tl_2026_05_tract.shp"
+            },
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/TRACT/tl_2026_06_tract.zip",
+              "entry": "tl_2026_06_tract.shp"
+            },
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/TRACT/tl_2026_08_tract.zip",
+              "entry": "tl_2026_08_tract.shp"
+            },
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/TRACT/tl_2026_09_tract.zip",
+              "entry": "tl_2026_09_tract.shp"
+            },
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/TRACT/tl_2026_10_tract.zip",
+              "entry": "tl_2026_10_tract.shp"
+            },
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/TRACT/tl_2026_11_tract.zip",
+              "entry": "tl_2026_11_tract.shp"
+            },
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/TRACT/tl_2026_12_tract.zip",
+              "entry": "tl_2026_12_tract.shp"
+            },
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/TRACT/tl_2026_13_tract.zip",
+              "entry": "tl_2026_13_tract.shp"
+            },
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/TRACT/tl_2026_15_tract.zip",
+              "entry": "tl_2026_15_tract.shp"
+            },
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/TRACT/tl_2026_16_tract.zip",
+              "entry": "tl_2026_16_tract.shp"
+            },
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/TRACT/tl_2026_17_tract.zip",
+              "entry": "tl_2026_17_tract.shp"
+            },
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/TRACT/tl_2026_18_tract.zip",
+              "entry": "tl_2026_18_tract.shp"
+            },
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/TRACT/tl_2026_19_tract.zip",
+              "entry": "tl_2026_19_tract.shp"
+            },
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/TRACT/tl_2026_20_tract.zip",
+              "entry": "tl_2026_20_tract.shp"
+            },
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/TRACT/tl_2026_21_tract.zip",
+              "entry": "tl_2026_21_tract.shp"
+            },
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/TRACT/tl_2026_22_tract.zip",
+              "entry": "tl_2026_22_tract.shp"
+            },
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/TRACT/tl_2026_23_tract.zip",
+              "entry": "tl_2026_23_tract.shp"
+            },
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/TRACT/tl_2026_24_tract.zip",
+              "entry": "tl_2026_24_tract.shp"
+            },
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/TRACT/tl_2026_25_tract.zip",
+              "entry": "tl_2026_25_tract.shp"
+            },
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/TRACT/tl_2026_26_tract.zip",
+              "entry": "tl_2026_26_tract.shp"
+            },
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/TRACT/tl_2026_27_tract.zip",
+              "entry": "tl_2026_27_tract.shp"
+            },
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/TRACT/tl_2026_28_tract.zip",
+              "entry": "tl_2026_28_tract.shp"
+            },
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/TRACT/tl_2026_29_tract.zip",
+              "entry": "tl_2026_29_tract.shp"
+            },
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/TRACT/tl_2026_30_tract.zip",
+              "entry": "tl_2026_30_tract.shp"
+            },
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/TRACT/tl_2026_31_tract.zip",
+              "entry": "tl_2026_31_tract.shp"
+            },
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/TRACT/tl_2026_32_tract.zip",
+              "entry": "tl_2026_32_tract.shp"
+            },
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/TRACT/tl_2026_33_tract.zip",
+              "entry": "tl_2026_33_tract.shp"
+            },
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/TRACT/tl_2026_34_tract.zip",
+              "entry": "tl_2026_34_tract.shp"
+            },
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/TRACT/tl_2026_35_tract.zip",
+              "entry": "tl_2026_35_tract.shp"
+            },
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/TRACT/tl_2026_36_tract.zip",
+              "entry": "tl_2026_36_tract.shp"
+            },
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/TRACT/tl_2026_37_tract.zip",
+              "entry": "tl_2026_37_tract.shp"
+            },
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/TRACT/tl_2026_38_tract.zip",
+              "entry": "tl_2026_38_tract.shp"
+            },
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/TRACT/tl_2026_39_tract.zip",
+              "entry": "tl_2026_39_tract.shp"
+            },
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/TRACT/tl_2026_40_tract.zip",
+              "entry": "tl_2026_40_tract.shp"
+            },
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/TRACT/tl_2026_41_tract.zip",
+              "entry": "tl_2026_41_tract.shp"
+            },
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/TRACT/tl_2026_42_tract.zip",
+              "entry": "tl_2026_42_tract.shp"
+            },
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/TRACT/tl_2026_44_tract.zip",
+              "entry": "tl_2026_44_tract.shp"
+            },
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/TRACT/tl_2026_45_tract.zip",
+              "entry": "tl_2026_45_tract.shp"
+            },
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/TRACT/tl_2026_46_tract.zip",
+              "entry": "tl_2026_46_tract.shp"
+            },
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/TRACT/tl_2026_47_tract.zip",
+              "entry": "tl_2026_47_tract.shp"
+            },
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/TRACT/tl_2026_48_tract.zip",
+              "entry": "tl_2026_48_tract.shp"
+            },
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/TRACT/tl_2026_49_tract.zip",
+              "entry": "tl_2026_49_tract.shp"
+            },
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/TRACT/tl_2026_50_tract.zip",
+              "entry": "tl_2026_50_tract.shp"
+            },
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/TRACT/tl_2026_51_tract.zip",
+              "entry": "tl_2026_51_tract.shp"
+            },
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/TRACT/tl_2026_53_tract.zip",
+              "entry": "tl_2026_53_tract.shp"
+            },
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/TRACT/tl_2026_54_tract.zip",
+              "entry": "tl_2026_54_tract.shp"
+            },
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/TRACT/tl_2026_55_tract.zip",
+              "entry": "tl_2026_55_tract.shp"
+            },
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/TRACT/tl_2026_56_tract.zip",
+              "entry": "tl_2026_56_tract.shp"
+            },
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/TRACT/tl_2026_60_tract.zip",
+              "entry": "tl_2026_60_tract.shp"
+            },
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/TRACT/tl_2026_66_tract.zip",
+              "entry": "tl_2026_66_tract.shp"
+            },
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/TRACT/tl_2026_69_tract.zip",
+              "entry": "tl_2026_69_tract.shp"
+            },
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/TRACT/tl_2026_72_tract.zip",
+              "entry": "tl_2026_72_tract.shp"
+            },
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/TRACT/tl_2026_78_tract.zip",
+              "entry": "tl_2026_78_tract.shp"
+            }
+          ]
+        },
+        {
+          "scopes": {
+            "state": [
+              "06",
+              "44"
+            ]
+          },
+          "issues": [],
+          "downloads": [
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/TRACT/tl_2026_06_tract.zip",
+              "entry": "tl_2026_06_tract.shp"
+            },
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/TRACT/tl_2026_44_tract.zip",
+              "entry": "tl_2026_44_tract.shp"
+            }
+          ]
+        },
+        {
+          "scopes": {
+            "state": [
+              "03"
+            ]
+          },
+          "issues": [
+            {
+              "path": [
+                "state",
+                0
+              ],
+              "reason": "invalid_scope_value",
+              "message": "not a value you can choose"
+            }
+          ],
+          "downloads": null
+        },
+        {
+          "scopes": {
+            "state": [
+              "CA"
+            ]
+          },
+          "issues": [
+            {
+              "path": [
+                "state",
+                0
+              ],
+              "reason": "invalid_scope_value",
+              "message": "not a value you can choose"
+            }
+          ],
+          "downloads": null
+        }
+      ],
+      "files": [
+        {
+          "file": {
+            "format": "shapefile",
+            "columns": [
+              "STATEFP",
+              "COUNTYFP",
+              "TRACTCE",
+              "GEOID",
+              {
+                "name": "geom",
+                "geometry": true
+              }
+            ],
+            "values": {
+              "GEOID": "06037101110"
+            }
+          },
+          "detected": "us.tiger.tract"
+        },
+        {
+          "file": {
+            "format": "shapefile",
+            "columns": [
+              "STATEFP",
+              "COUNTYFP",
+              "TRACTCE",
+              "BLKGRPCE",
+              "GEOID",
+              {
+                "name": "geom",
+                "geometry": true
+              }
+            ],
+            "values": {
+              "GEOID": "060371011101"
+            }
+          },
+          "detected": "us.tiger.bg"
+        }
+      ],
+      "columns": []
+    },
+    "us.tiger.bg": {
+      "scopes": [
+        {
+          "scopes": {
+            "state": [
+              "11"
+            ]
+          },
+          "issues": [],
+          "downloads": [
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/BG/tl_2026_11_bg.zip",
+              "entry": "tl_2026_11_bg.shp"
+            }
+          ]
+        }
+      ],
+      "files": [
+        {
+          "file": {
+            "format": "shapefile",
+            "columns": [
+              "STATEFP",
+              "COUNTYFP",
+              "TRACTCE",
+              "BLKGRPCE",
+              "GEOID",
+              {
+                "name": "geom",
+                "geometry": true
+              }
+            ],
+            "values": {
+              "GEOID": "060371011101"
+            }
+          },
+          "detected": "us.tiger.bg"
+        }
+      ],
+      "columns": []
+    },
+    "us.tiger.place": {
+      "scopes": [
+        {
+          "scopes": {
+            "state": [
+              "60",
+              "78"
+            ]
+          },
+          "issues": [],
+          "downloads": [
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/PLACE/tl_2026_60_place.zip",
+              "entry": "tl_2026_60_place.shp"
+            },
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/PLACE/tl_2026_78_place.zip",
+              "entry": "tl_2026_78_place.shp"
+            }
+          ]
+        }
+      ],
+      "files": [
+        {
+          "file": {
+            "format": "shapefile",
+            "columns": [
+              "STATEFP",
+              "PLACEFP",
+              "PLACENS",
+              "GEOID",
+              {
+                "name": "geom",
+                "geometry": true
+              }
+            ],
+            "values": {
+              "GEOID": "0644000"
+            }
+          },
+          "detected": "us.tiger.place"
+        }
+      ],
+      "columns": []
+    },
+    "us.tiger.zcta520": {
+      "scopes": [
+        {
+          "scopes": {},
+          "issues": [],
+          "downloads": [
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/ZCTA520/tl_2026_us_zcta520.zip",
+              "entry": "tl_2026_us_zcta520.shp"
+            }
+          ]
+        }
+      ],
+      "files": [
+        {
+          "file": {
+            "format": "shapefile",
+            "columns": [
+              "ZCTA5CE20",
+              "GEOID20",
+              "GEOIDFQ20",
+              {
+                "name": "geom",
+                "geometry": true
+              }
+            ]
+          },
+          "detected": "us.tiger.zcta520"
+        },
+        {
+          "file": {
+            "format": "shapefile",
+            "columns": [
+              "ZCTA5CE20",
+              "GEOID20"
+            ]
+          },
+          "detected": null
+        }
+      ],
+      "columns": []
+    },
+    "us.tiger.cousub": {
+      "scopes": [
+        {
+          "scopes": {},
+          "issues": [],
+          "downloads": [
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/COUSUB/tl_2026_01_cousub.zip",
+              "entry": "tl_2026_01_cousub.shp"
+            },
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/COUSUB/tl_2026_02_cousub.zip",
+              "entry": "tl_2026_02_cousub.shp"
+            },
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/COUSUB/tl_2026_04_cousub.zip",
+              "entry": "tl_2026_04_cousub.shp"
+            },
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/COUSUB/tl_2026_05_cousub.zip",
+              "entry": "tl_2026_05_cousub.shp"
+            },
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/COUSUB/tl_2026_06_cousub.zip",
+              "entry": "tl_2026_06_cousub.shp"
+            },
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/COUSUB/tl_2026_08_cousub.zip",
+              "entry": "tl_2026_08_cousub.shp"
+            },
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/COUSUB/tl_2026_09_cousub.zip",
+              "entry": "tl_2026_09_cousub.shp"
+            },
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/COUSUB/tl_2026_10_cousub.zip",
+              "entry": "tl_2026_10_cousub.shp"
+            },
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/COUSUB/tl_2026_11_cousub.zip",
+              "entry": "tl_2026_11_cousub.shp"
+            },
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/COUSUB/tl_2026_12_cousub.zip",
+              "entry": "tl_2026_12_cousub.shp"
+            },
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/COUSUB/tl_2026_13_cousub.zip",
+              "entry": "tl_2026_13_cousub.shp"
+            },
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/COUSUB/tl_2026_15_cousub.zip",
+              "entry": "tl_2026_15_cousub.shp"
+            },
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/COUSUB/tl_2026_16_cousub.zip",
+              "entry": "tl_2026_16_cousub.shp"
+            },
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/COUSUB/tl_2026_17_cousub.zip",
+              "entry": "tl_2026_17_cousub.shp"
+            },
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/COUSUB/tl_2026_18_cousub.zip",
+              "entry": "tl_2026_18_cousub.shp"
+            },
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/COUSUB/tl_2026_19_cousub.zip",
+              "entry": "tl_2026_19_cousub.shp"
+            },
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/COUSUB/tl_2026_20_cousub.zip",
+              "entry": "tl_2026_20_cousub.shp"
+            },
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/COUSUB/tl_2026_21_cousub.zip",
+              "entry": "tl_2026_21_cousub.shp"
+            },
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/COUSUB/tl_2026_22_cousub.zip",
+              "entry": "tl_2026_22_cousub.shp"
+            },
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/COUSUB/tl_2026_23_cousub.zip",
+              "entry": "tl_2026_23_cousub.shp"
+            },
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/COUSUB/tl_2026_24_cousub.zip",
+              "entry": "tl_2026_24_cousub.shp"
+            },
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/COUSUB/tl_2026_25_cousub.zip",
+              "entry": "tl_2026_25_cousub.shp"
+            },
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/COUSUB/tl_2026_26_cousub.zip",
+              "entry": "tl_2026_26_cousub.shp"
+            },
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/COUSUB/tl_2026_27_cousub.zip",
+              "entry": "tl_2026_27_cousub.shp"
+            },
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/COUSUB/tl_2026_28_cousub.zip",
+              "entry": "tl_2026_28_cousub.shp"
+            },
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/COUSUB/tl_2026_29_cousub.zip",
+              "entry": "tl_2026_29_cousub.shp"
+            },
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/COUSUB/tl_2026_30_cousub.zip",
+              "entry": "tl_2026_30_cousub.shp"
+            },
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/COUSUB/tl_2026_31_cousub.zip",
+              "entry": "tl_2026_31_cousub.shp"
+            },
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/COUSUB/tl_2026_32_cousub.zip",
+              "entry": "tl_2026_32_cousub.shp"
+            },
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/COUSUB/tl_2026_33_cousub.zip",
+              "entry": "tl_2026_33_cousub.shp"
+            },
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/COUSUB/tl_2026_34_cousub.zip",
+              "entry": "tl_2026_34_cousub.shp"
+            },
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/COUSUB/tl_2026_35_cousub.zip",
+              "entry": "tl_2026_35_cousub.shp"
+            },
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/COUSUB/tl_2026_36_cousub.zip",
+              "entry": "tl_2026_36_cousub.shp"
+            },
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/COUSUB/tl_2026_37_cousub.zip",
+              "entry": "tl_2026_37_cousub.shp"
+            },
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/COUSUB/tl_2026_38_cousub.zip",
+              "entry": "tl_2026_38_cousub.shp"
+            },
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/COUSUB/tl_2026_39_cousub.zip",
+              "entry": "tl_2026_39_cousub.shp"
+            },
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/COUSUB/tl_2026_40_cousub.zip",
+              "entry": "tl_2026_40_cousub.shp"
+            },
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/COUSUB/tl_2026_41_cousub.zip",
+              "entry": "tl_2026_41_cousub.shp"
+            },
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/COUSUB/tl_2026_42_cousub.zip",
+              "entry": "tl_2026_42_cousub.shp"
+            },
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/COUSUB/tl_2026_44_cousub.zip",
+              "entry": "tl_2026_44_cousub.shp"
+            },
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/COUSUB/tl_2026_45_cousub.zip",
+              "entry": "tl_2026_45_cousub.shp"
+            },
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/COUSUB/tl_2026_46_cousub.zip",
+              "entry": "tl_2026_46_cousub.shp"
+            },
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/COUSUB/tl_2026_47_cousub.zip",
+              "entry": "tl_2026_47_cousub.shp"
+            },
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/COUSUB/tl_2026_48_cousub.zip",
+              "entry": "tl_2026_48_cousub.shp"
+            },
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/COUSUB/tl_2026_49_cousub.zip",
+              "entry": "tl_2026_49_cousub.shp"
+            },
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/COUSUB/tl_2026_50_cousub.zip",
+              "entry": "tl_2026_50_cousub.shp"
+            },
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/COUSUB/tl_2026_51_cousub.zip",
+              "entry": "tl_2026_51_cousub.shp"
+            },
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/COUSUB/tl_2026_53_cousub.zip",
+              "entry": "tl_2026_53_cousub.shp"
+            },
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/COUSUB/tl_2026_54_cousub.zip",
+              "entry": "tl_2026_54_cousub.shp"
+            },
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/COUSUB/tl_2026_55_cousub.zip",
+              "entry": "tl_2026_55_cousub.shp"
+            },
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/COUSUB/tl_2026_56_cousub.zip",
+              "entry": "tl_2026_56_cousub.shp"
+            },
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/COUSUB/tl_2026_60_cousub.zip",
+              "entry": "tl_2026_60_cousub.shp"
+            },
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/COUSUB/tl_2026_66_cousub.zip",
+              "entry": "tl_2026_66_cousub.shp"
+            },
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/COUSUB/tl_2026_69_cousub.zip",
+              "entry": "tl_2026_69_cousub.shp"
+            },
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/COUSUB/tl_2026_72_cousub.zip",
+              "entry": "tl_2026_72_cousub.shp"
+            },
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/COUSUB/tl_2026_78_cousub.zip",
+              "entry": "tl_2026_78_cousub.shp"
+            }
+          ]
+        },
+        {
+          "scopes": {
+            "state": [
+              "09",
+              "25"
+            ]
+          },
+          "issues": [],
+          "downloads": [
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/COUSUB/tl_2026_09_cousub.zip",
+              "entry": "tl_2026_09_cousub.shp"
+            },
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/COUSUB/tl_2026_25_cousub.zip",
+              "entry": "tl_2026_25_cousub.shp"
+            }
+          ]
+        }
+      ],
+      "files": [
+        {
+          "file": {
+            "format": "shapefile",
+            "columns": [
+              "STATEFP",
+              "COUNTYFP",
+              "COUSUBFP",
+              "COUSUBNS",
+              "GEOID",
+              {
+                "name": "geom",
+                "geometry": true
+              }
+            ],
+            "values": {
+              "GEOID": "0900104720"
+            }
+          },
+          "detected": "us.tiger.cousub"
+        },
+        {
+          "file": {
+            "format": "shapefile",
+            "columns": [
+              "STATEFP",
+              "COUNTYFP",
+              "COUSUBFP",
+              "COUSUBNS",
+              "GEOID",
+              {
+                "name": "geom",
+                "geometry": true
+              }
+            ],
+            "values": {
+              "GEOID": "06037"
+            }
+          },
+          "detected": null
+        }
+      ],
+      "columns": []
+    },
+    "us.tiger.primaryroads": {
+      "scopes": [
+        {
+          "scopes": {},
+          "issues": [],
+          "downloads": [
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/PRIMARYROADS/tl_2026_us_primaryroads.zip",
+              "entry": "tl_2026_us_primaryroads.shp"
+            }
+          ]
+        }
+      ],
+      "files": [],
+      "columns": []
+    },
+    "us.tiger.prisecroads": {
+      "scopes": [
+        {
+          "scopes": {},
+          "issues": [],
+          "downloads": [
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/PRISECROADS/tl_2026_01_prisecroads.zip",
+              "entry": "tl_2026_01_prisecroads.shp"
+            },
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/PRISECROADS/tl_2026_02_prisecroads.zip",
+              "entry": "tl_2026_02_prisecroads.shp"
+            },
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/PRISECROADS/tl_2026_04_prisecroads.zip",
+              "entry": "tl_2026_04_prisecroads.shp"
+            },
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/PRISECROADS/tl_2026_05_prisecroads.zip",
+              "entry": "tl_2026_05_prisecroads.shp"
+            },
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/PRISECROADS/tl_2026_06_prisecroads.zip",
+              "entry": "tl_2026_06_prisecroads.shp"
+            },
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/PRISECROADS/tl_2026_08_prisecroads.zip",
+              "entry": "tl_2026_08_prisecroads.shp"
+            },
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/PRISECROADS/tl_2026_09_prisecroads.zip",
+              "entry": "tl_2026_09_prisecroads.shp"
+            },
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/PRISECROADS/tl_2026_10_prisecroads.zip",
+              "entry": "tl_2026_10_prisecroads.shp"
+            },
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/PRISECROADS/tl_2026_11_prisecroads.zip",
+              "entry": "tl_2026_11_prisecroads.shp"
+            },
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/PRISECROADS/tl_2026_12_prisecroads.zip",
+              "entry": "tl_2026_12_prisecroads.shp"
+            },
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/PRISECROADS/tl_2026_13_prisecroads.zip",
+              "entry": "tl_2026_13_prisecroads.shp"
+            },
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/PRISECROADS/tl_2026_15_prisecroads.zip",
+              "entry": "tl_2026_15_prisecroads.shp"
+            },
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/PRISECROADS/tl_2026_16_prisecroads.zip",
+              "entry": "tl_2026_16_prisecroads.shp"
+            },
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/PRISECROADS/tl_2026_17_prisecroads.zip",
+              "entry": "tl_2026_17_prisecroads.shp"
+            },
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/PRISECROADS/tl_2026_18_prisecroads.zip",
+              "entry": "tl_2026_18_prisecroads.shp"
+            },
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/PRISECROADS/tl_2026_19_prisecroads.zip",
+              "entry": "tl_2026_19_prisecroads.shp"
+            },
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/PRISECROADS/tl_2026_20_prisecroads.zip",
+              "entry": "tl_2026_20_prisecroads.shp"
+            },
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/PRISECROADS/tl_2026_21_prisecroads.zip",
+              "entry": "tl_2026_21_prisecroads.shp"
+            },
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/PRISECROADS/tl_2026_22_prisecroads.zip",
+              "entry": "tl_2026_22_prisecroads.shp"
+            },
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/PRISECROADS/tl_2026_23_prisecroads.zip",
+              "entry": "tl_2026_23_prisecroads.shp"
+            },
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/PRISECROADS/tl_2026_24_prisecroads.zip",
+              "entry": "tl_2026_24_prisecroads.shp"
+            },
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/PRISECROADS/tl_2026_25_prisecroads.zip",
+              "entry": "tl_2026_25_prisecroads.shp"
+            },
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/PRISECROADS/tl_2026_26_prisecroads.zip",
+              "entry": "tl_2026_26_prisecroads.shp"
+            },
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/PRISECROADS/tl_2026_27_prisecroads.zip",
+              "entry": "tl_2026_27_prisecroads.shp"
+            },
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/PRISECROADS/tl_2026_28_prisecroads.zip",
+              "entry": "tl_2026_28_prisecroads.shp"
+            },
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/PRISECROADS/tl_2026_29_prisecroads.zip",
+              "entry": "tl_2026_29_prisecroads.shp"
+            },
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/PRISECROADS/tl_2026_30_prisecroads.zip",
+              "entry": "tl_2026_30_prisecroads.shp"
+            },
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/PRISECROADS/tl_2026_31_prisecroads.zip",
+              "entry": "tl_2026_31_prisecroads.shp"
+            },
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/PRISECROADS/tl_2026_32_prisecroads.zip",
+              "entry": "tl_2026_32_prisecroads.shp"
+            },
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/PRISECROADS/tl_2026_33_prisecroads.zip",
+              "entry": "tl_2026_33_prisecroads.shp"
+            },
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/PRISECROADS/tl_2026_34_prisecroads.zip",
+              "entry": "tl_2026_34_prisecroads.shp"
+            },
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/PRISECROADS/tl_2026_35_prisecroads.zip",
+              "entry": "tl_2026_35_prisecroads.shp"
+            },
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/PRISECROADS/tl_2026_36_prisecroads.zip",
+              "entry": "tl_2026_36_prisecroads.shp"
+            },
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/PRISECROADS/tl_2026_37_prisecroads.zip",
+              "entry": "tl_2026_37_prisecroads.shp"
+            },
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/PRISECROADS/tl_2026_38_prisecroads.zip",
+              "entry": "tl_2026_38_prisecroads.shp"
+            },
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/PRISECROADS/tl_2026_39_prisecroads.zip",
+              "entry": "tl_2026_39_prisecroads.shp"
+            },
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/PRISECROADS/tl_2026_40_prisecroads.zip",
+              "entry": "tl_2026_40_prisecroads.shp"
+            },
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/PRISECROADS/tl_2026_41_prisecroads.zip",
+              "entry": "tl_2026_41_prisecroads.shp"
+            },
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/PRISECROADS/tl_2026_42_prisecroads.zip",
+              "entry": "tl_2026_42_prisecroads.shp"
+            },
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/PRISECROADS/tl_2026_44_prisecroads.zip",
+              "entry": "tl_2026_44_prisecroads.shp"
+            },
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/PRISECROADS/tl_2026_45_prisecroads.zip",
+              "entry": "tl_2026_45_prisecroads.shp"
+            },
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/PRISECROADS/tl_2026_46_prisecroads.zip",
+              "entry": "tl_2026_46_prisecroads.shp"
+            },
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/PRISECROADS/tl_2026_47_prisecroads.zip",
+              "entry": "tl_2026_47_prisecroads.shp"
+            },
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/PRISECROADS/tl_2026_48_prisecroads.zip",
+              "entry": "tl_2026_48_prisecroads.shp"
+            },
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/PRISECROADS/tl_2026_49_prisecroads.zip",
+              "entry": "tl_2026_49_prisecroads.shp"
+            },
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/PRISECROADS/tl_2026_50_prisecroads.zip",
+              "entry": "tl_2026_50_prisecroads.shp"
+            },
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/PRISECROADS/tl_2026_51_prisecroads.zip",
+              "entry": "tl_2026_51_prisecroads.shp"
+            },
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/PRISECROADS/tl_2026_53_prisecroads.zip",
+              "entry": "tl_2026_53_prisecroads.shp"
+            },
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/PRISECROADS/tl_2026_54_prisecroads.zip",
+              "entry": "tl_2026_54_prisecroads.shp"
+            },
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/PRISECROADS/tl_2026_55_prisecroads.zip",
+              "entry": "tl_2026_55_prisecroads.shp"
+            },
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/PRISECROADS/tl_2026_56_prisecroads.zip",
+              "entry": "tl_2026_56_prisecroads.shp"
+            },
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/PRISECROADS/tl_2026_60_prisecroads.zip",
+              "entry": "tl_2026_60_prisecroads.shp"
+            },
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/PRISECROADS/tl_2026_66_prisecroads.zip",
+              "entry": "tl_2026_66_prisecroads.shp"
+            },
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/PRISECROADS/tl_2026_69_prisecroads.zip",
+              "entry": "tl_2026_69_prisecroads.shp"
+            },
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/PRISECROADS/tl_2026_72_prisecroads.zip",
+              "entry": "tl_2026_72_prisecroads.shp"
+            },
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/PRISECROADS/tl_2026_78_prisecroads.zip",
+              "entry": "tl_2026_78_prisecroads.shp"
+            }
+          ]
+        },
+        {
+          "scopes": {
+            "state": [
+              "06"
+            ]
+          },
+          "issues": [],
+          "downloads": [
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/PRISECROADS/tl_2026_06_prisecroads.zip",
+              "entry": "tl_2026_06_prisecroads.shp"
+            }
+          ]
+        }
+      ],
+      "files": [],
+      "columns": []
+    },
+    "us.tiger.rails": {
+      "scopes": [
+        {
+          "scopes": {},
+          "issues": [],
+          "downloads": [
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/RAILS/tl_2026_us_rails.zip",
+              "entry": "tl_2026_us_rails.shp"
+            }
+          ]
+        }
+      ],
+      "files": [],
+      "columns": []
+    },
+    "us.tiger.cbsa": {
+      "scopes": [
+        {
+          "scopes": {},
+          "issues": [],
+          "downloads": [
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/CBSA/tl_2026_us_cbsa.zip",
+              "entry": "tl_2026_us_cbsa.shp"
+            }
+          ]
+        }
+      ],
+      "files": [],
+      "columns": []
+    },
+    "us.tiger.addrfeat": {
+      "scopes": [
+        {
+          "scopes": {},
+          "issues": [
+            {
+              "path": [
+                "county"
+              ],
+              "reason": "scope_required",
+              "message": "choose at least one"
+            }
+          ],
+          "downloads": null
+        },
+        {
+          "scopes": {
+            "county": [
+              "06037",
+              "36081",
+              "11001"
+            ]
+          },
+          "issues": [],
+          "downloads": [
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/ADDRFEAT/tl_2026_06037_addrfeat.zip",
+              "entry": "tl_2026_06037_addrfeat.shp"
+            },
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/ADDRFEAT/tl_2026_36081_addrfeat.zip",
+              "entry": "tl_2026_36081_addrfeat.shp"
+            },
+            {
+              "url": "https://www2.census.gov/geo/tiger/TIGER2026/ADDRFEAT/tl_2026_11001_addrfeat.zip",
+              "entry": "tl_2026_11001_addrfeat.shp"
+            }
+          ]
+        },
+        {
+          "scopes": {
+            "county": [
+              "6037"
+            ]
+          },
+          "issues": [
+            {
+              "path": [
+                "county",
+                0
+              ],
+              "reason": "invalid_scope_value",
+              "message": "not a value you can choose"
+            }
+          ],
+          "downloads": null
+        },
+        {
+          "scopes": {
+            "county": [
+              "06037/../x"
+            ]
+          },
+          "issues": [
+            {
+              "path": [
+                "county",
+                0
+              ],
+              "reason": "invalid_scope_value",
+              "message": "not a value you can choose"
+            }
+          ],
+          "downloads": null
+        }
+      ],
+      "files": [
+        {
+          "file": {
+            "format": "shapefile",
+            "columns": [
+              "TLID",
+              "TFIDL",
+              "TFIDR",
+              "ARIDL",
+              "ARIDR",
+              "LINEARID",
+              "FULLNAME",
+              "LFROMHN",
+              "LTOHN",
+              "RFROMHN",
+              "RTOHN",
+              "ZIPL",
+              "ZIPR",
+              "EDGE_MTFCC",
+              "ROAD_MTFCC",
+              "PARITYL",
+              "PARITYR",
+              "PLUS4L",
+              "PLUS4R",
+              "LFROMTYP",
+              "LTOTYP",
+              "RFROMTYP",
+              "RTOTYP",
+              "OFFSETL",
+              "OFFSETR",
+              {
+                "name": "geom",
+                "geometry": true
+              }
+            ],
+            "values": {
+              "FULLNAME": "Queens Blvd"
+            }
+          },
+          "detected": "us.tiger.addrfeat"
+        },
+        {
+          "file": {
+            "format": "shapefile",
+            "columns": [
+              "TLID",
+              "FULLNAME",
+              "LINEARID",
+              {
+                "name": "geom",
+                "geometry": true
+              }
+            ],
+            "values": {}
+          },
+          "detected": null
+        }
+      ],
+      "columns": []
+    },
+    "us.acs5.b01003": {
+      "scopes": [
+        {
+          "scopes": {},
+          "issues": [],
+          "downloads": [
+            {
+              "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/5YRData/acsdt5y2024-b01003.dat",
+              "entry": "acsdt5y2024-b01003.dat"
+            }
+          ]
+        }
+      ],
+      "files": [],
+      "columns": []
+    },
+    "us.acs5.b01002": {
+      "scopes": [
+        {
+          "scopes": {},
+          "issues": [],
+          "downloads": [
+            {
+              "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/5YRData/acsdt5y2024-b01002.dat",
+              "entry": "acsdt5y2024-b01002.dat"
+            }
+          ]
+        }
+      ],
+      "files": [],
+      "columns": []
+    },
+    "us.acs5.b19013": {
+      "scopes": [
+        {
+          "scopes": {},
+          "issues": [],
+          "downloads": [
+            {
+              "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/5YRData/acsdt5y2024-b19013.dat",
+              "entry": "acsdt5y2024-b19013.dat"
+            }
+          ]
+        }
+      ],
+      "files": [],
+      "columns": []
+    },
+    "us.acs5.b25077": {
+      "scopes": [
+        {
+          "scopes": {},
+          "issues": [],
+          "downloads": [
+            {
+              "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/5YRData/acsdt5y2024-b25077.dat",
+              "entry": "acsdt5y2024-b25077.dat"
+            }
+          ]
+        }
+      ],
+      "files": [],
+      "columns": []
+    },
+    "us.acs5.b25064": {
+      "scopes": [
+        {
+          "scopes": {},
+          "issues": [],
+          "downloads": [
+            {
+              "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/5YRData/acsdt5y2024-b25064.dat",
+              "entry": "acsdt5y2024-b25064.dat"
+            }
+          ]
+        }
+      ],
+      "files": [],
+      "columns": []
+    },
+    "us.usgs.gnis": {
+      "scopes": [
+        {
+          "scopes": {},
+          "issues": [],
+          "downloads": [
+            {
+              "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/GeographicNames/DomesticNames/DomesticNames_National_Text.zip",
+              "entry": "Text/DomesticNames_National.txt"
+            }
+          ]
+        },
+        {
+          "scopes": {
+            "state": [
+              "AL",
+              "VI"
+            ]
+          },
+          "issues": [],
+          "downloads": [
+            {
+              "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/GeographicNames/DomesticNames/DomesticNames_AL_Text.zip",
+              "entry": "Text/DomesticNames_AL.txt"
+            },
+            {
+              "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/GeographicNames/DomesticNames/DomesticNames_VI_Text.zip",
+              "entry": "Text/DomesticNames_VI.txt"
+            }
+          ]
+        },
+        {
+          "scopes": {
+            "state": [
+              "01"
+            ]
+          },
+          "issues": [
+            {
+              "path": [
+                "state",
+                0
+              ],
+              "reason": "invalid_scope_value",
+              "message": "not a value you can choose"
+            }
+          ],
+          "downloads": null
+        },
+        {
+          "scopes": {
+            "state": [
+              "XX"
+            ]
+          },
+          "issues": [
+            {
+              "path": [
+                "state",
+                0
+              ],
+              "reason": "invalid_scope_value",
+              "message": "not a value you can choose"
+            }
+          ],
+          "downloads": null
+        }
+      ],
+      "files": [],
+      "columns": []
+    },
+    "us.cb.state": {
+      "scopes": [
+        {
+          "scopes": {},
+          "issues": [],
+          "downloads": [
+            {
+              "url": "https://www2.census.gov/geo/tiger/GENZ2025/shp/cb_2025_us_state_500k.zip",
+              "entry": "cb_2025_us_state_500k.shp"
+            }
+          ]
+        }
+      ],
+      "files": [],
+      "columns": []
+    },
+    "us.cb.county": {
+      "scopes": [
+        {
+          "scopes": {},
+          "issues": [],
+          "downloads": [
+            {
+              "url": "https://www2.census.gov/geo/tiger/GENZ2025/shp/cb_2025_us_county_500k.zip",
+              "entry": "cb_2025_us_county_500k.shp"
+            }
+          ]
+        }
+      ],
+      "files": [],
+      "columns": []
+    },
+    "us.cb.cousub": {
+      "scopes": [
+        {
+          "scopes": {},
+          "issues": [],
+          "downloads": [
+            {
+              "url": "https://www2.census.gov/geo/tiger/GENZ2025/shp/cb_2025_us_cousub_500k.zip",
+              "entry": "cb_2025_us_cousub_500k.shp"
+            }
+          ]
+        }
+      ],
+      "files": [],
+      "columns": []
+    }
+  },
+  "geocoders": {
+    "us.tiger": {
+      "columns": [
+        {
+          "name": "address",
+          "looksLike": true
+        },
+        {
+          "name": "notes",
+          "looksLike": false
+        },
+        {
+          "name": "address",
+          "looksLike": false
+        }
+      ],
+      "addresses": [
+        {
+          "address": "123 N Main St Apt 4, Springfield, IL 62701",
+          "partitions": [],
+          "parsed": {
+            "number": "123",
+            "number_plain": "123",
+            "street": "N MAIN ST",
+            "street_core": "MAIN ST",
+            "unit": "4",
+            "city": "SPRINGFIELD",
+            "city_key": "SPRINGFIELD",
+            "state": "IL",
+            "state_fips": "17",
+            "zip": "62701"
+          }
+        },
+        {
+          "address": "33-01 Queens Blvd, Long Island City, NY 11101",
+          "partitions": [],
+          "parsed": {
+            "number": "01",
+            "number_prefix": "33",
+            "street": "QUEENS BLVD",
+            "street_core": "QUEENS BLVD",
+            "city": "LONG ISLAND CITY",
+            "city_key": "LONG IS CITY",
+            "state": "NY",
+            "state_fips": "36",
+            "zip": "11101"
+          }
+        },
+        {
+          "address": "33-1 Queens Boulevard, Long Island City, NY 11101-1234",
+          "partitions": [],
+          "parsed": {
+            "number": "1",
+            "number_prefix": "33",
+            "street": "QUEENS BLVD",
+            "street_core": "QUEENS BLVD",
+            "city": "LONG ISLAND CITY",
+            "city_key": "LONG IS CITY",
+            "state": "NY",
+            "state_fips": "36",
+            "zip": "11101"
+          }
+        },
+        {
+          "address": "1600 Pennsylvania Avenue Northwest Washington DC 20500",
+          "partitions": [],
+          "parsed": {
+            "number": "1600",
+            "number_plain": "1600",
+            "street": "PENNSYLVANIA AVE NW",
+            "street_core": "PENNSYLVANIA AVE",
+            "city": "WASHINGTON",
+            "city_key": "WASHINGTON",
+            "state": "DC",
+            "state_fips": "11",
+            "zip": "20500"
+          }
+        },
+        {
+          "address": "123 1/2 S Atlantic Ave, Monterey Park, California",
+          "partitions": [],
+          "parsed": {
+            "number": "123",
+            "number_plain": "123",
+            "street": "S ATLANTIC AVE",
+            "street_core": "ATLANTIC AVE",
+            "city": "MONTEREY PARK",
+            "city_key": "MONTEREY PARK",
+            "state": "CA",
+            "state_fips": "06"
+          }
+        },
+        {
+          "address": "123A Beach 116th Street, Queens, NY 11694, USA",
+          "partitions": [],
+          "parsed": {
+            "number": "123",
+            "number_plain": "123",
+            "street": "BCH 116 ST",
+            "street_core": "BCH 116 ST",
+            "city": "QUEENS",
+            "city_key": "QUEENS",
+            "state": "NY",
+            "state_fips": "36",
+            "zip": "11694"
+          }
+        },
+        {
+          "address": "350 5th Ave #3400, New York, NY 10118",
+          "partitions": [],
+          "parsed": {
+            "number": "350",
+            "number_plain": "350",
+            "street": "5 AVE",
+            "street_core": "5 AVE",
+            "unit": "3400",
+            "city": "NEW YORK",
+            "city_key": "NEW YORK",
+            "state": "NY",
+            "state_fips": "36",
+            "zip": "10118"
+          }
+        },
+        {
+          "address": "500 W Temple St, Suite 200, Los Angeles, CA 90012",
+          "partitions": [],
+          "parsed": {
+            "number": "500",
+            "number_plain": "500",
+            "street": "W TEMPLE ST",
+            "street_core": "TEMPLE ST",
+            "unit": "200",
+            "city": "LOS ANGELES",
+            "city_key": "LOS ANGELES",
+            "state": "CA",
+            "state_fips": "06",
+            "zip": "90012"
+          }
+        },
+        {
+          "address": "Main Street, Springfield, IL 62701",
+          "partitions": [],
+          "parsed": {
+            "street": "MAIN ST",
+            "street_core": "MAIN ST",
+            "city": "SPRINGFIELD",
+            "city_key": "SPRINGFIELD",
+            "state": "IL",
+            "state_fips": "17",
+            "zip": "62701"
+          }
+        },
+        {
+          "address": "PO Box 12, Springfield, IL",
+          "partitions": [],
+          "parsed": {
+            "city": "SPRINGFIELD",
+            "city_key": "SPRINGFIELD",
+            "state": "IL",
+            "state_fips": "17"
+          }
+        },
+        {
+          "address": "Mount Vernon, WA",
+          "partitions": [],
+          "parsed": {
+            "city": "MOUNT VERNON",
+            "city_key": "MT VERNON",
+            "state": "WA",
+            "state_fips": "53"
+          }
+        },
+        {
+          "address": "123 Main St Springfield IL",
+          "partitions": [],
+          "parsed": {
+            "number": "123",
+            "number_plain": "123",
+            "street": "MAIN ST",
+            "street_core": "MAIN ST",
+            "city": "SPRINGFIELD",
+            "city_key": "SPRINGFIELD",
+            "state": "IL",
+            "state_fips": "17"
+          }
+        },
+        {
+          "address": "350 Fifth Avenue New York NY",
+          "partitions": [],
+          "parsed": {
+            "number": "350",
+            "number_plain": "350",
+            "street": "5 AVE",
+            "street_core": "5 AVE",
+            "city": "NEW YORK",
+            "city_key": "NEW YORK",
+            "state": "NY",
+            "state_fips": "36"
+          }
+        },
+        {
+          "address": "168-48 Powells Cove Blvd, NY 11357",
+          "partitions": [],
+          "parsed": {
+            "number": "48",
+            "number_prefix": "168",
+            "street": "POWELLS CV BLVD",
+            "street_core": "POWELLS CV BLVD",
+            "state": "NY",
+            "state_fips": "36",
+            "zip": "11357"
+          }
+        },
+        {
+          "address": "5507 D Marchbanks Lane SW, Washington, DC 20032",
+          "partitions": [],
+          "parsed": {
+            "number": "5507",
+            "number_plain": "5507",
+            "street": "MARCHBANKS LN SW",
+            "street_core": "MARCHBANKS LN",
+            "unit": "D",
+            "city": "WASHINGTON",
+            "city_key": "WASHINGTON",
+            "state": "DC",
+            "state_fips": "11",
+            "zip": "20032"
+          }
+        },
+        {
+          "address": "210 B Street SW, Washington, DC 20319",
+          "partitions": [],
+          "parsed": {
+            "number": "210",
+            "number_plain": "210",
+            "street": "B ST SW",
+            "street_core": "B ST",
+            "city": "WASHINGTON",
+            "city_key": "WASHINGTON",
+            "state": "DC",
+            "state_fips": "11",
+            "zip": "20319"
+          }
+        },
+        {
+          "address": "16538 Via Floresta, Pacific Palisades, CA 90272",
+          "partitions": [],
+          "parsed": {
+            "number": "16538",
+            "number_plain": "16538",
+            "street": "VIA FLORESTA",
+            "street_core": "VIA FLORESTA",
+            "city": "PACIFIC PALISADES",
+            "city_key": "PACIFIC PALISADES",
+            "state": "CA",
+            "state_fips": "06",
+            "zip": "90272"
+          }
+        },
+        {
+          "address": "2210 Mt Vernon Ave APT4, Alexandria, VA 22301",
+          "partitions": [],
+          "parsed": {
+            "number": "2210",
+            "number_plain": "2210",
+            "street": "MT VERNON AVE",
+            "street_core": "MT VERNON AVE",
+            "unit": "4",
+            "city": "ALEXANDRIA",
+            "city_key": "ALEXANDRIA",
+            "state": "VA",
+            "state_fips": "51",
+            "zip": "22301"
+          }
+        },
+        {
+          "address": "612 E Washington Blvd Number 11, Pasadena, CA 91104",
+          "partitions": [],
+          "parsed": {
+            "number": "612",
+            "number_plain": "612",
+            "street": "E WASHINGTON BLVD",
+            "street_core": "WASHINGTON BLVD",
+            "unit": "11",
+            "city": "PASADENA",
+            "city_key": "PASADENA",
+            "state": "CA",
+            "state_fips": "06",
+            "zip": "91104"
+          }
+        },
+        {
+          "address": "950 S Flower St 110, Los Angeles, CA 90015",
+          "partitions": [],
+          "parsed": {
+            "number": "950",
+            "number_plain": "950",
+            "street": "S FLOWER ST",
+            "street_core": "FLOWER ST",
+            "unit": "110",
+            "city": "LOS ANGELES",
+            "city_key": "LOS ANGELES",
+            "state": "CA",
+            "state_fips": "06",
+            "zip": "90015"
+          }
+        },
+        {
+          "address": "533 East Avenue J10, Lancaster, CA 93535",
+          "partitions": [],
+          "parsed": {
+            "number": "533",
+            "number_plain": "533",
+            "street": "E AVE J10",
+            "street_core": "AVE J10",
+            "city": "LANCASTER",
+            "city_key": "LANCASTER",
+            "state": "CA",
+            "state_fips": "06",
+            "zip": "93535"
+          }
+        },
+        {
+          "address": "12 County Road 5, TX 75001",
+          "partitions": [],
+          "parsed": {
+            "number": "12",
+            "number_plain": "12",
+            "street": "COUNTY RD 5",
+            "street_core": "COUNTY RD 5",
+            "state": "TX",
+            "state_fips": "48",
+            "zip": "75001"
+          }
+        },
+        {
+          "address": "Texas",
+          "partitions": [],
+          "parsed": {
+            "state": "TX",
+            "state_fips": "48"
+          }
+        },
+        {
+          "address": "Log in",
+          "partitions": [],
+          "parsed": {
+            "street": "LOG IN",
+            "street_core": "LOG IN"
+          }
+        },
+        {
+          "address": "鳥取市面影1-2-3",
+          "partitions": [],
+          "parsed": {
+            "street": "鳥取市面影1-2-3",
+            "street_core": "鳥取市面影1-2-3"
+          }
+        }
+      ]
+    }
+  },
+  "words": [
+    {
+      "cells": [
+        "06037",
+        "Los Angeles County",
+        "10014009"
+      ],
+      "total": false,
+      "note": false
+    },
+    {
+      "cells": [
+        "Total",
+        null,
+        "331449281"
+      ],
+      "total": true,
+      "note": false
+    },
+    {
+      "cells": [
+        "Note: estimates",
+        null,
+        null
+      ],
+      "total": false,
+      "note": true
+    },
+    {
+      "cells": [
+        "Source: U.S. Census Bureau",
+        null,
+        null
+      ],
+      "total": false,
+      "note": true
+    }
+  ]
+}

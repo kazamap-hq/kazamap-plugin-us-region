@@ -1,0 +1,230 @@
+{
+  "version": 8,
+  "name": "U.S. blank map (dark)",
+  "glyphs": "https://gsi-cyberjapan.github.io/optimal_bvmap/glyphs/{fontstack}/{range}.pbf",
+  "sources": {
+    "kazamap": {
+      "type": "vector"
+    }
+  },
+  "layers": [
+    {
+      "id": "background",
+      "type": "background",
+      "paint": {
+        "background-color": "#14181c"
+      }
+    },
+    {
+      "id": "land",
+      "type": "fill",
+      "source": "kazamap",
+      "source-layer": "state",
+      "paint": {
+        "fill-color": "#202226"
+      }
+    },
+    {
+      "id": "cousub_line",
+      "type": "line",
+      "source": "kazamap",
+      "source-layer": "cousub_boundary",
+      "minzoom": 8,
+      "layout": {
+        "line-cap": "round",
+        "line-join": "round"
+      },
+      "paint": {
+        "line-color": "#62666b",
+        "line-width": [
+          "interpolate",
+          [
+            "linear"
+          ],
+          [
+            "zoom"
+          ],
+          8,
+          0.5,
+          14,
+          1.2
+        ],
+        "line-dasharray": [
+          3,
+          2
+        ]
+      }
+    },
+    {
+      "id": "county_line",
+      "type": "line",
+      "source": "kazamap",
+      "source-layer": "county",
+      "minzoom": 4,
+      "layout": {
+        "line-cap": "round",
+        "line-join": "round"
+      },
+      "paint": {
+        "line-color": "#7c7c7c",
+        "line-width": [
+          "interpolate",
+          [
+            "linear"
+          ],
+          [
+            "zoom"
+          ],
+          4,
+          0.4,
+          12,
+          1.2,
+          14,
+          1.5
+        ]
+      }
+    },
+    {
+      "id": "state_line",
+      "type": "line",
+      "source": "kazamap",
+      "source-layer": "state",
+      "layout": {
+        "line-cap": "round",
+        "line-join": "round"
+      },
+      "paint": {
+        "line-color": "#9a9a9a",
+        "line-width": [
+          "interpolate",
+          [
+            "linear"
+          ],
+          [
+            "zoom"
+          ],
+          3,
+          0.8,
+          5,
+          1,
+          8,
+          1.5,
+          12,
+          2.5
+        ]
+      }
+    },
+    {
+      "id": "cousub_label",
+      "type": "symbol",
+      "source": "kazamap",
+      "source-layer": "cousub_label",
+      "minzoom": 10,
+      "layout": {
+        "text-field": [
+          "get",
+          "name"
+        ],
+        "text-font": [
+          "NotoSansJP-Regular"
+        ],
+        "text-size": [
+          "interpolate",
+          [
+            "linear"
+          ],
+          [
+            "zoom"
+          ],
+          10,
+          10,
+          14,
+          12
+        ],
+        "text-max-width": 8,
+        "text-padding": 4
+      },
+      "paint": {
+        "text-color": "#a8a8a8",
+        "text-halo-color": "#202226",
+        "text-halo-width": 1.5
+      }
+    },
+    {
+      "id": "county_label",
+      "type": "symbol",
+      "source": "kazamap",
+      "source-layer": "county_label",
+      "minzoom": 7,
+      "layout": {
+        "text-field": [
+          "get",
+          "name"
+        ],
+        "text-font": [
+          "NotoSansJP-Regular"
+        ],
+        "text-size": [
+          "interpolate",
+          [
+            "linear"
+          ],
+          [
+            "zoom"
+          ],
+          7,
+          10,
+          10,
+          12,
+          14,
+          13
+        ],
+        "text-max-width": 8,
+        "text-padding": 4
+      },
+      "paint": {
+        "text-color": "#a8a8a8",
+        "text-halo-color": "#202226",
+        "text-halo-width": 1.5
+      }
+    },
+    {
+      "id": "state_label",
+      "type": "symbol",
+      "source": "kazamap",
+      "source-layer": "state_label",
+      "minzoom": 3,
+      "layout": {
+        "text-field": [
+          "get",
+          "name"
+        ],
+        "text-font": [
+          "NotoSansJP-Regular"
+        ],
+        "text-size": [
+          "interpolate",
+          [
+            "linear"
+          ],
+          [
+            "zoom"
+          ],
+          3,
+          10,
+          6,
+          13,
+          10,
+          15
+        ],
+        "text-max-width": 8,
+        "text-padding": 4
+      },
+      "paint": {
+        "text-color": "#c8c8c8",
+        "text-halo-color": "#202226",
+        "text-halo-width": 1.5
+      }
+    }
+  ]
+}

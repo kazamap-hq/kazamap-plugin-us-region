@@ -1,0 +1,163 @@
+{
+  "areas": {
+    "dc": {
+      "samples": 8863,
+      "levels": {
+        "us.address": {
+          "count": 8598,
+          "percent": 97,
+          "p50_m": 36,
+          "p90_m": 75
+        },
+        "us.address_core": {
+          "count": 36,
+          "percent": 0.4,
+          "p50_m": 54,
+          "p90_m": 335
+        },
+        "us.street": {
+          "count": 72,
+          "percent": 0.8,
+          "p50_m": 320,
+          "p90_m": 1329
+        },
+        "us.place": {
+          "count": 157,
+          "percent": 1.8
+        }
+      }
+    },
+    "nyc": {
+      "samples": 11103,
+      "levels": {
+        "us.address": {
+          "count": 10742,
+          "percent": 96.7,
+          "p50_m": 30,
+          "p90_m": 59
+        },
+        "us.address_core": {
+          "count": 15,
+          "percent": 0.1,
+          "p50_m": 43,
+          "p90_m": 138
+        },
+        "us.street": {
+          "count": 273,
+          "percent": 2.5,
+          "p50_m": 255,
+          "p90_m": 757
+        },
+        "us.state": {
+          "count": 73,
+          "percent": 0.7
+        }
+      }
+    },
+    "la": {
+      "samples": 10596,
+      "levels": {
+        "us.address": {
+          "count": 9655,
+          "percent": 91.1,
+          "p50_m": 33,
+          "p90_m": 78
+        },
+        "us.address_core": {
+          "count": 460,
+          "percent": 4.3,
+          "p50_m": 34,
+          "p90_m": 114
+        },
+        "us.street": {
+          "count": 109,
+          "percent": 1,
+          "p50_m": 634,
+          "p90_m": 2332
+        },
+        "us.place": {
+          "count": 322,
+          "percent": 3
+        },
+        "us.state": {
+          "count": 50,
+          "percent": 0.5
+        }
+      }
+    }
+  },
+  "facilities": [
+    {
+      "input": "1600 Pennsylvania Ave NW, Washington, DC 20500",
+      "level": "us.address",
+      "address": "1600 Pennsylvania Ave NW 20500",
+      "point": [
+        -77.03511,
+        38.89863
+      ]
+    },
+    {
+      "input": "1350 Pennsylvania Avenue Northwest, Washington, DC 20004",
+      "level": "us.address",
+      "address": "1350 Pennsylvania Ave NW 20004",
+      "point": [
+        -77.03021,
+        38.89537
+      ]
+    },
+    {
+      "input": "120-55 Queens Blvd, Kew Gardens, NY 11415",
+      "level": "us.street",
+      "address": "Queens Blvd 11415",
+      "point": [
+        -73.82813,
+        40.71312
+      ]
+    },
+    {
+      "input": "200 N Spring St, Los Angeles, CA 90012",
+      "level": "us.address_core",
+      "address": "200 S Spring St 90012",
+      "point": [
+        -118.24548,
+        34.05162
+      ]
+    },
+    {
+      "input": "500 West Temple Street, Los Angeles, CA 90012",
+      "level": "us.address",
+      "address": "500 W Temple St 90012",
+      "point": [
+        -118.2456,
+        34.05724
+      ]
+    },
+    {
+      "input": "350 Fifth Avenue, New York, NY 10118",
+      "level": "us.place",
+      "address": "New York, NY",
+      "point": [
+        -73.87732,
+        40.6972
+      ]
+    },
+    {
+      "input": "Pasadena, CA",
+      "level": "us.place",
+      "address": "Pasadena, CA",
+      "point": [
+        -118.17299,
+        34.1844
+      ]
+    },
+    {
+      "input": "Texas",
+      "level": "us.state",
+      "address": "TX",
+      "point": [
+        -99.68307,
+        31.16875
+      ]
+    }
+  ]
+}
