@@ -72,6 +72,10 @@ CI compares your branch with `main` (`check.ts --base`) and labels the pull requ
 Clone kazamap, put this pack at `kazamap/plugins/us`, run `npm ci` in `shared/` and `api/`, then run from `kazamap/api`:
 
 ```bash
+KAZAMAP_PLUGINS=us node ../plugin-api/gen.mjs
+```
+
+```bash
 npx tsx ../plugin-api/check.ts ../plugins/us --official --base upstream/main
 ```
 
@@ -80,9 +84,10 @@ npx tsx ../plugin-api/harness/run.ts ../plugins/us
 ```
 
 ```bash
-npm run plugin:typecheck && KAZAMAP_PLUGINS=us node ../plugin-api/gen.mjs && npx tsc --noEmit -p .
+npm run plugin:typecheck && npx tsc --noEmit -p .
 ```
 
+- Run `gen.mjs` first: `check.ts` and the contract tests need the file it generates (`shared/plugins.gen.ts`).
 - `--base` takes the `main` of this repository as a git ref (here the remote is named `upstream`; run `git fetch upstream` first). It prints the same risk level and changes that CI will show.
 - Add one contract test sample for each definition you add, including values that must be rejected. Update the golden file with `--update`, then read it.
 - Step-by-step guide (for people and for AI): kazamap's [docs/plugins/README.md](https://github.com/kazamap-hq/kazamap/blob/main/docs/plugins/README.md).
@@ -185,6 +190,10 @@ CI が `main` との差分を取り（`check.ts --base`）、危険度の段を�
 kazamap を clone し、このパックを `kazamap/plugins/us` に置き、`shared/`・`api/` で `npm ci` してから、`kazamap/api` で回します。
 
 ```bash
+KAZAMAP_PLUGINS=us node ../plugin-api/gen.mjs
+```
+
+```bash
 npx tsx ../plugin-api/check.ts ../plugins/us --official --base upstream/main
 ```
 
@@ -193,9 +202,10 @@ npx tsx ../plugin-api/harness/run.ts ../plugins/us
 ```
 
 ```bash
-npm run plugin:typecheck && KAZAMAP_PLUGINS=us node ../plugin-api/gen.mjs && npx tsc --noEmit -p .
+npm run plugin:typecheck && npx tsc --noEmit -p .
 ```
 
+- `gen.mjs` を最初に流してください。`check.ts` とコントラクトテストは、これが生成するファイル（`shared/plugins.gen.ts`）を使います
 - `--base` には、このリポジトリの `main` を git の ref で渡します（ここではリモートの名前を `upstream` にしています。先に `git fetch upstream`）。CI が出すのと同じ段と変わったものが出ます
 - 定義を 1 つ追加したら、コントラクトテストの見本も 1 つ追加してください。通すべきでない値も入れます。golden は `--update` で書き直し、中身を読んでください
 - 手順書（人にも AI にも渡せる形）：kazamap の [docs/plugins/README.md](https://github.com/kazamap-hq/kazamap/blob/main/docs/plugins/README.md)
