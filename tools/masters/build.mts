@@ -377,7 +377,7 @@ const buildShapes = (oldShapes: { code: string, src: Vintage }[]): { shapes: Sha
         -- bbox は島を落とす前の範囲（陸で切った後。現在の郡は TIGER の COUNTY を切った範囲）
         CREATE TABLE extents AS SELECT level, src, code, ${BBOX_SQL("g")} AS bbox
             FROM (SELECT level, src, code, ST_Collect(geom) AS g FROM parts GROUP BY level, src, code) x;
-        -- 簡略化するのは下位区分（現在）と古い版の郡。現在の郡・州は下位区分をつなぐ（判断 1-A）
+        -- 簡略化するのは下位区分（現在）と古いバージョンの郡。現在の郡・州は下位区分をつなぐ（判断 1-A）
         CREATE TABLE units AS
             SELECT level, src, code, ST_Multi(ST_Collect(geom ORDER BY part, sub)) AS geom FROM (
                 SELECT *, row_number() OVER (PARTITION BY level, src, code ORDER BY area DESC) AS rn FROM parts WHERE NOT (level = 'county' AND src = '${YEAR}')
